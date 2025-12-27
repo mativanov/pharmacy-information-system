@@ -1,0 +1,754 @@
+[
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ApotekarskeUstanoveController",
+    "Method": "GetAll",
+    "RelativePath": "api/ApotekarskeUstanove",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.DistributeriController",
+    "Method": "GetAll",
+    "RelativePath": "api/Distributeri",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.LekoviController",
+    "Method": "GetAll",
+    "RelativePath": "api/Lekovi",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.LekoviController",
+    "Method": "Create",
+    "RelativePath": "api/Lekovi",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "III_deo_projekta.DTOs.LekUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.LekoviController",
+    "Method": "GetById",
+    "RelativePath": "api/Lekovi/{komercijalniNaziv}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "komercijalniNaziv",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.LekoviController",
+    "Method": "Update",
+    "RelativePath": "api/Lekovi/{komercijalniNaziv}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "komercijalniNaziv",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "III_deo_projekta.DTOs.LekUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.LekoviController",
+    "Method": "Delete",
+    "RelativePath": "api/Lekovi/{komercijalniNaziv}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "komercijalniNaziv",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.LekoviController",
+    "Method": "GetObliciPakovanja",
+    "RelativePath": "api/Lekovi/{komercijalniNaziv}/oblici-pakovanja",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "komercijalniNaziv",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.LekoviController",
+    "Method": "AddOblikPakovanja",
+    "RelativePath": "api/Lekovi/{komercijalniNaziv}/oblici-pakovanja",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "komercijalniNaziv",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "III_deo_projekta.DTOs.OblikPakovanjaUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.LekoviController",
+    "Method": "UpdateOblikPakovanja",
+    "RelativePath": "api/Lekovi/oblici-pakovanja/{oblikId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "oblikId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "III_deo_projekta.DTOs.OblikPakovanjaUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.LekoviController",
+    "Method": "DeleteOblikPakovanja",
+    "RelativePath": "api/Lekovi/oblici-pakovanja/{oblikId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "oblikId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ProdajneJediniceController",
+    "Method": "GetAll",
+    "RelativePath": "api/ProdajneJedinice",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ProdajneJediniceController",
+    "Method": "Create",
+    "RelativePath": "api/ProdajneJedinice",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "III_deo_projekta.DTOs.ProdajnaJedinicaUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ProdajneJediniceController",
+    "Method": "GetById",
+    "RelativePath": "api/ProdajneJedinice/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ProdajneJediniceController",
+    "Method": "Update",
+    "RelativePath": "api/ProdajneJedinice/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "III_deo_projekta.DTOs.ProdajnaJedinicaUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ProdajneJediniceController",
+    "Method": "Delete",
+    "RelativePath": "api/ProdajneJedinice/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ProdajneJediniceController",
+    "Method": "GetKontrole",
+    "RelativePath": "api/ProdajneJedinice/{id}/kontrole",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ProdajneJediniceController",
+    "Method": "AddKontrola",
+    "RelativePath": "api/ProdajneJedinice/{id}/kontrole",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "III_deo_projekta.DTOs.KontrolaUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ProdajneJediniceController",
+    "Method": "UpdateKontrola",
+    "RelativePath": "api/ProdajneJedinice/{id}/kontrole/{kontrolaId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "kontrolaId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "III_deo_projekta.DTOs.KontrolaUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ProdajneJediniceController",
+    "Method": "DeleteKontrola",
+    "RelativePath": "api/ProdajneJedinice/{id}/kontrole/{kontrolaId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "kontrolaId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ProdajneJediniceController",
+    "Method": "GetRadnaVremena",
+    "RelativePath": "api/ProdajneJedinice/{id}/radna-vremena",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ProdajneJediniceController",
+    "Method": "AddRadnoVreme",
+    "RelativePath": "api/ProdajneJedinice/{id}/radna-vremena",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "III_deo_projekta.DTOs.RadnoVremeUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ProdajneJediniceController",
+    "Method": "GetZalihe",
+    "RelativePath": "api/ProdajneJedinice/{id}/zalihe",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ProdajneJediniceController",
+    "Method": "AddZaliha",
+    "RelativePath": "api/ProdajneJedinice/{id}/zalihe",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "III_deo_projekta.DTOs.ZalihaUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ProdajneJediniceController",
+    "Method": "UpdateZaliha",
+    "RelativePath": "api/ProdajneJedinice/{id}/zalihe/{zalihaId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "zalihaId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "III_deo_projekta.DTOs.ZalihaUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ProdajneJediniceController",
+    "Method": "DeleteZaliha",
+    "RelativePath": "api/ProdajneJedinice/{id}/zalihe/{zalihaId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "zalihaId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ProdajneJediniceController",
+    "Method": "DeleteRadnoVreme",
+    "RelativePath": "api/ProdajneJedinice/radna-vremena/{radnoVremeId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "radnoVremeId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ProizvodjaciController",
+    "Method": "GetAll",
+    "RelativePath": "api/Proizvodjaci",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ProizvodjaciController",
+    "Method": "Create",
+    "RelativePath": "api/Proizvodjaci",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "III_deo_projekta.DTOs.ProizvodjacUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ProizvodjaciController",
+    "Method": "GetById",
+    "RelativePath": "api/Proizvodjaci/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ProizvodjaciController",
+    "Method": "Update",
+    "RelativePath": "api/Proizvodjaci/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "III_deo_projekta.DTOs.ProizvodjacUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ProizvodjaciController",
+    "Method": "Delete",
+    "RelativePath": "api/Proizvodjaci/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ReceptiController",
+    "Method": "GetAll",
+    "RelativePath": "api/Recepti",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ReceptiController",
+    "Method": "Create",
+    "RelativePath": "api/Recepti",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "III_deo_projekta.DTOs.ReceptUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ReceptiController",
+    "Method": "GetById",
+    "RelativePath": "api/Recepti/{serijskiBroj}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "serijskiBroj",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ReceptiController",
+    "Method": "Update",
+    "RelativePath": "api/Recepti/{serijskiBroj}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "serijskiBroj",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "III_deo_projekta.DTOs.ReceptUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ReceptiController",
+    "Method": "Delete",
+    "RelativePath": "api/Recepti/{serijskiBroj}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "serijskiBroj",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ZaposleniController",
+    "Method": "GetAll",
+    "RelativePath": "api/Zaposleni",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ZaposleniController",
+    "Method": "Create",
+    "RelativePath": "api/Zaposleni",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "III_deo_projekta.DTOs.ZaposleniUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ZaposleniController",
+    "Method": "GetById",
+    "RelativePath": "api/Zaposleni/{maticniBroj}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maticniBroj",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ZaposleniController",
+    "Method": "Update",
+    "RelativePath": "api/Zaposleni/{maticniBroj}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maticniBroj",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "III_deo_projekta.DTOs.ZaposleniUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ZaposleniController",
+    "Method": "Delete",
+    "RelativePath": "api/Zaposleni/{maticniBroj}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maticniBroj",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ZaposleniController",
+    "Method": "UpsertRaspored",
+    "RelativePath": "api/Zaposleni/{maticniBroj}/raspored",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maticniBroj",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "III_deo_projekta.DTOs.RasporedRadaUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "III_deo_projekta.Controllers.ZaposleniController",
+    "Method": "DeleteRaspored",
+    "RelativePath": "api/Zaposleni/{maticniBroj}/raspored/{prodajnaJedinicaId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maticniBroj",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "prodajnaJedinicaId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

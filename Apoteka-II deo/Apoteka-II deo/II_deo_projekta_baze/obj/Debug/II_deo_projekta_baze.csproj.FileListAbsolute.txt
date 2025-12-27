@@ -1,0 +1,541 @@
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.exe.config
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.exe
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.pdb
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\Antlr3.Runtime.dll
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\FluentNHibernate.dll
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\Iesi.Collections.dll
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\NHibernate.dll
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\Remotion.Linq.dll
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\Remotion.Linq.EagerFetching.dll
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\System.Buffers.dll
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\System.Data.SqlClient.dll
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\System.Formats.Asn1.dll
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\System.Memory.dll
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\System.Text.Json.dll
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\System.ValueTuple.dll
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\Antlr3.Runtime.xml
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\FluentNHibernate.pdb
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\FluentNHibernate.xml
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\Iesi.Collections.xml
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\NHibernate.xml
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\Remotion.Linq.xml
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\Remotion.Linq.EagerFetching.xml
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\System.Buffers.xml
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\System.Data.SqlClient.xml
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\System.Formats.Asn1.xml
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\System.Memory.xml
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\System.Text.Json.xml
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\bin\Debug\System.ValueTuple.xml
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.GlavnaForma.resources
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Properties.Resources.resources
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ProdajnaJedinicaForma.resources
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.LekForma.resources
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ReceptForma.resources
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZalihaForma.resources
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.FarmaceutForma.resources
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZaposleniForma.resources
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZaposleniDetaljiForma.resources
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.LekDetaljiForma.resources
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ProdajnaJedinicaDetaljiForma.resources
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.FarmaceutDetaljiForma.resources
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ReceptDetaljiForma.resources
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZalihaDetaljiForma.resources
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.GenerateResource.cache
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\obj\Debug\II_deo_p.019E4FFB.Up2Date
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.exe
+C:\Users\User\Desktop\ProjekatZadatak2\ProjekatZadatak2\II-deo-projekta-SBP-main\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.pdb
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.exe.config
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.exe
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.pdb
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Antlr3.Runtime.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Iesi.Collections.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\NHibernate.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.EagerFetching.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Buffers.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Data.SqlClient.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Formats.Asn1.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Memory.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Json.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.ValueTuple.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Antlr3.Runtime.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.pdb
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Iesi.Collections.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\NHibernate.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.EagerFetching.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Buffers.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Data.SqlClient.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Formats.Asn1.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Memory.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Json.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.ValueTuple.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.exe.config
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.GlavnaForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Properties.Resources.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ProdajnaJedinicaForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.LekForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ReceptForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZalihaForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZaposleniForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZaposleniDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.LekDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ProdajnaJedinicaDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ReceptDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZalihaDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.GenerateResource.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_p.019E4FFB.Up2Date
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.exe
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.pdb
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.exe.config
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.exe
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.pdb
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Antlr3.Runtime.dll
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.dll
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Iesi.Collections.dll
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\NHibernate.dll
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.dll
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.EagerFetching.dll
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Buffers.dll
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Data.SqlClient.dll
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Formats.Asn1.dll
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Memory.dll
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Json.dll
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.ValueTuple.dll
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Antlr3.Runtime.xml
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.pdb
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.xml
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Iesi.Collections.xml
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\NHibernate.xml
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.xml
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.EagerFetching.xml
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Buffers.xml
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Data.SqlClient.xml
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Formats.Asn1.xml
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Memory.xml
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Json.xml
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.ValueTuple.xml
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.exe.config
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.GlavnaForma.resources
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Properties.Resources.resources
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ProdajnaJedinicaForma.resources
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.LekForma.resources
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ReceptForma.resources
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZalihaForma.resources
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZaposleniForma.resources
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZaposleniDetaljiForma.resources
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.LekDetaljiForma.resources
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ProdajnaJedinicaDetaljiForma.resources
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ReceptDetaljiForma.resources
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZalihaDetaljiForma.resources
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_p.019E4FFB.Up2Date
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.exe
+C:\Users\User\Desktop\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.pdb
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.exe.config
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.exe
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.pdb
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.exe.config
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.exe
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.pdb
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Antlr3.Runtime.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Iesi.Collections.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\NHibernate.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.EagerFetching.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Buffers.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Data.SqlClient.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Formats.Asn1.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Memory.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Json.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.ValueTuple.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Antlr3.Runtime.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.pdb
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Iesi.Collections.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\NHibernate.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.EagerFetching.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Buffers.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Data.SqlClient.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Formats.Asn1.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Memory.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Json.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.ValueTuple.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.GlavnaForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Properties.Resources.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ProdajnaJedinicaForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.LekForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ReceptForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZalihaForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZaposleniForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZaposleniDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.LekDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ProdajnaJedinicaDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ReceptDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZalihaDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.GenerateResource.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final2\Apoteka-II deo final\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_p.019E4FFB.Up2Date
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.exe.config
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.exe
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.pdb
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Antlr3.Runtime.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Iesi.Collections.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\NHibernate.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.EagerFetching.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Buffers.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Data.SqlClient.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Formats.Asn1.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Memory.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Json.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.ValueTuple.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Antlr3.Runtime.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.pdb
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Iesi.Collections.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\NHibernate.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.EagerFetching.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Buffers.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Data.SqlClient.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Formats.Asn1.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Memory.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Json.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.ValueTuple.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.exe.config
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.GlavnaForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Properties.Resources.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ProdajnaJedinicaForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.LekForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ReceptForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZalihaForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZaposleniForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZaposleniDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.LekDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ProdajnaJedinicaDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ReceptDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZalihaDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.GenerateResource.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_p.019E4FFB.Up2Date
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.exe
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.pdb
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.exe.config
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.exe
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.pdb
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Antlr3.Runtime.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Iesi.Collections.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\NHibernate.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.EagerFetching.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Buffers.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Data.SqlClient.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Formats.Asn1.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Memory.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Json.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.ValueTuple.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Antlr3.Runtime.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.pdb
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Iesi.Collections.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\NHibernate.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.EagerFetching.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Buffers.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Data.SqlClient.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Formats.Asn1.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Memory.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Json.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.ValueTuple.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.exe.config
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.GlavnaForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Properties.Resources.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ProdajnaJedinicaForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.LekForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ReceptForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZalihaForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZaposleniForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZaposleniDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.LekDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ProdajnaJedinicaDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ReceptDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZalihaDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.GenerateResource.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_p.019E4FFB.Up2Date
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.exe
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-II deo final version\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.pdb
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.exe.config
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.GlavnaForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Properties.Resources.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ProdajnaJedinicaForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.LekForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ReceptForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZalihaForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZaposleniForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZaposleniDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.LekDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ProdajnaJedinicaDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ReceptDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZalihaDetaljiForma.resources
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.GenerateResource.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.exe
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.pdb
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.exe.config
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.exe
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.pdb
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Antlr3.Runtime.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Iesi.Collections.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\NHibernate.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.EagerFetching.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Buffers.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Data.SqlClient.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Formats.Asn1.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Memory.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Json.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.ValueTuple.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Antlr3.Runtime.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.pdb
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Iesi.Collections.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\NHibernate.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.EagerFetching.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Buffers.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Data.SqlClient.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Formats.Asn1.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Memory.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Json.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.ValueTuple.xml
+C:\Users\PC\Desktop\Faks\BazePodataka\DRUGI DEO\Apoteka-II deo final version V2\Apoteka-II deo final v3\Apoteka-II deo final v3\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_p.019E4FFB.Up2Date
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.exe.config
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.exe
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.pdb
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Antlr3.Runtime.dll
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.dll
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Iesi.Collections.dll
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\NHibernate.dll
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.dll
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.EagerFetching.dll
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Buffers.dll
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Data.SqlClient.dll
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Formats.Asn1.dll
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Memory.dll
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Json.dll
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.ValueTuple.dll
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Antlr3.Runtime.xml
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.pdb
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.xml
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Iesi.Collections.xml
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\NHibernate.xml
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.xml
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.EagerFetching.xml
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Buffers.xml
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Data.SqlClient.xml
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Formats.Asn1.xml
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Memory.xml
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Json.xml
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.ValueTuple.xml
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.exe.config
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.GlavnaForma.resources
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Properties.Resources.resources
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ProdajnaJedinicaForma.resources
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.LekForma.resources
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ReceptForma.resources
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZalihaForma.resources
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZaposleniForma.resources
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZaposleniDetaljiForma.resources
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.LekDetaljiForma.resources
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ProdajnaJedinicaDetaljiForma.resources
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ReceptDetaljiForma.resources
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZalihaDetaljiForma.resources
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.GenerateResource.cache
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_p.019E4FFB.Up2Date
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.exe
+C:\Users\PC\Desktop\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.pdb
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.exe.config
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.exe
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\II_deo_projekta_baze.pdb
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Antlr3.Runtime.dll
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.dll
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Iesi.Collections.dll
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\NHibernate.dll
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.dll
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.EagerFetching.dll
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Buffers.dll
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Data.SqlClient.dll
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Formats.Asn1.dll
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Memory.dll
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Json.dll
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.ValueTuple.dll
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Antlr3.Runtime.xml
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.pdb
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\FluentNHibernate.xml
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Iesi.Collections.xml
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\NHibernate.xml
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.xml
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\Remotion.Linq.EagerFetching.xml
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Buffers.xml
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Data.SqlClient.xml
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Formats.Asn1.xml
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Memory.xml
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Text.Json.xml
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\bin\Debug\System.ValueTuple.xml
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.exe.config
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.GlavnaForma.resources
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Properties.Resources.resources
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ProdajnaJedinicaForma.resources
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.LekForma.resources
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ReceptForma.resources
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZalihaForma.resources
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZaposleniForma.resources
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZaposleniDetaljiForma.resources
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.LekDetaljiForma.resources
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ProdajnaJedinicaDetaljiForma.resources
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ReceptDetaljiForma.resources
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.Forme.ZalihaDetaljiForma.resources
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.GenerateResource.cache
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_p.019E4FFB.Up2Date
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.exe
+C:\Users\User\Downloads\Apoteka-II deo\Apoteka-II deo\II_deo_projekta_baze\obj\Debug\II_deo_projekta_baze.pdb

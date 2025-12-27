@@ -1,0 +1,240 @@
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.AssemblyInfo.cs
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\appsettings.json
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.staticwebassets.endpoints.json
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.exe
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.deps.json
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.runtimeconfig.json
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.pdb
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Antlr3.Runtime.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\FluentNHibernate.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Iesi.Collections.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Microsoft.OpenApi.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\NHibernate.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Oracle.ManagedDataAccess.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Remotion.Linq.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Remotion.Linq.EagerFetching.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.DirectoryServices.Protocols.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Drawing.Common.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Security.Permissions.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Windows.Extensions.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\linux\lib\net7.0\System.DirectoryServices.Protocols.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\osx\lib\net7.0\System.DirectoryServices.Protocols.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net7.0\System.DirectoryServices.Protocols.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\rjimswa.dswa.cache.json
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\scopedcss\bundle\III_deo_projekta.styles.css
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\staticwebassets.build.json.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_.D26BE98A.Up2Date
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\refint\III_deo_projekta.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.pdb
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.genruntimeconfig.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\ref\III_deo_projekta.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\appsettings.json
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.staticwebassets.endpoints.json
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.exe
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.deps.json
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.runtimeconfig.json
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.pdb
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Antlr3.Runtime.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\FluentNHibernate.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Iesi.Collections.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Microsoft.OpenApi.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\NHibernate.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Oracle.ManagedDataAccess.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Remotion.Linq.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Remotion.Linq.EagerFetching.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.DirectoryServices.Protocols.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Drawing.Common.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Security.Permissions.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Windows.Extensions.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\linux\lib\net7.0\System.DirectoryServices.Protocols.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\osx\lib\net7.0\System.DirectoryServices.Protocols.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net7.0\System.DirectoryServices.Protocols.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.AssemblyInfo.cs
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\rjimswa.dswa.cache.json
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\scopedcss\bundle\III_deo_projekta.styles.css
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\staticwebassets.build.json.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_.D26BE98A.Up2Date
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\refint\III_deo_projekta.dll
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.pdb
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.genruntimeconfig.cache
+C:\Users\PC\Desktop\Faks\BazePodataka\TRECI DEO\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\ref\III_deo_projekta.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\appsettings.json
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.staticwebassets.endpoints.json
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.exe
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.deps.json
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.runtimeconfig.json
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.pdb
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Antlr3.Runtime.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\FluentNHibernate.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Iesi.Collections.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Microsoft.OpenApi.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\NHibernate.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Oracle.ManagedDataAccess.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Remotion.Linq.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Remotion.Linq.EagerFetching.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.DirectoryServices.Protocols.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Drawing.Common.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Security.Permissions.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Windows.Extensions.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\linux\lib\net7.0\System.DirectoryServices.Protocols.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\osx\lib\net7.0\System.DirectoryServices.Protocols.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net7.0\System.DirectoryServices.Protocols.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.AssemblyInfo.cs
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\rjimswa.dswa.cache.json
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\scopedcss\bundle\III_deo_projekta.styles.css
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\staticwebassets.build.json.cache
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_.D26BE98A.Up2Date
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\refint\III_deo_projekta.dll
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.pdb
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.genruntimeconfig.cache
+C:\Users\PC\Desktop\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\ref\III_deo_projekta.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\appsettings.json
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.staticwebassets.endpoints.json
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.exe
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.deps.json
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.runtimeconfig.json
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\III_deo_projekta.pdb
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Antlr3.Runtime.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\FluentNHibernate.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Iesi.Collections.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Microsoft.OpenApi.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\NHibernate.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Oracle.ManagedDataAccess.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Remotion.Linq.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Remotion.Linq.EagerFetching.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.DirectoryServices.Protocols.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Drawing.Common.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Security.Permissions.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\System.Windows.Extensions.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\linux\lib\net7.0\System.DirectoryServices.Protocols.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\osx\lib\net7.0\System.DirectoryServices.Protocols.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net7.0\System.DirectoryServices.Protocols.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.AssemblyInfo.cs
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\rjimswa.dswa.cache.json
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\scopedcss\bundle\III_deo_projekta.styles.css
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\staticwebassets.build.json.cache
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_.D26BE98A.Up2Date
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\refint\III_deo_projekta.dll
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.pdb
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\III_deo_projekta.genruntimeconfig.cache
+C:\Users\User\Desktop\apoteka\Apoteka-III deo\Apoteka-III deo\III_deo_projekta\obj\Debug\net7.0\ref\III_deo_projekta.dll

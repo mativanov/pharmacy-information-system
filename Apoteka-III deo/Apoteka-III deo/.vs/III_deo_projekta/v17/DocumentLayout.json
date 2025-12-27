@@ -1,0 +1,1141 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\entiteti\\distributer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\entiteti\\distributer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\mapiranja\\distributermapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\mapiranja\\distributermapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\dtos\\distributerdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\dtos\\distributerdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\controllers\\distributericontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\controllers\\distributericontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\mapiranja\\tehnicarmapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\mapiranja\\tehnicarmapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\controllers\\zaposlenicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\controllers\\zaposlenicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\datalayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\datalayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\mapiranja\\zaposlenimapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\mapiranja\\zaposlenimapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\mapiranja\\zalihamapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\mapiranja\\zalihamapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\mapiranja\\stavkareceptamapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\mapiranja\\stavkareceptamapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\mapiranja\\standardnaapotekamapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\mapiranja\\standardnaapotekamapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\mapiranja\\specijalizovanaapotekamapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\mapiranja\\specijalizovanaapotekamapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\mapiranja\\sekundarnakategorijamapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\mapiranja\\sekundarnakategorijamapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\mapiranja\\receptmapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\mapiranja\\receptmapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\mapiranja\\rasporedradamapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\mapiranja\\rasporedradamapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\mapiranja\\radnovrememapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\mapiranja\\radnovrememapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\mapiranja\\proizvodjacmapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\mapiranja\\proizvodjacmapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\mapiranja\\prodajnajedinicamapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\mapiranja\\prodajnajedinicamapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\mapiranja\\primarnagrupamapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\mapiranja\\primarnagrupamapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\mapiranja\\oblikpakovanjamapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\mapiranja\\oblikpakovanjamapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\mapiranja\\menadzermapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\mapiranja\\menadzermapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\mapiranja\\magacionermapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\mapiranja\\magacionermapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\mapiranja\\lekmapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\mapiranja\\lekmapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\mapiranja\\kontrolamapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\mapiranja\\kontrolamapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\mapiranja\\farmaceutmapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\mapiranja\\farmaceutmapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\mapiranja\\apotekasalaboratorijommapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\mapiranja\\apotekasalaboratorijommapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\mapiranja\\apotekarskaustanovamapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\mapiranja\\apotekarskaustanovamapiranje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\entiteti\\zaposleni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\entiteti\\zaposleni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\entiteti\\zaliha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\entiteti\\zaliha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\entiteti\\tehnicar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\entiteti\\tehnicar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\entiteti\\standardnaapoteka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\entiteti\\standardnaapoteka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\entiteti\\stavkarecepta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\entiteti\\stavkarecepta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\entiteti\\specijalizovanaapoteka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\entiteti\\specijalizovanaapoteka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\entiteti\\sekundarnakategorija.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\entiteti\\sekundarnakategorija.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\entiteti\\recept.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\entiteti\\recept.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\entiteti\\rasporedrada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\entiteti\\rasporedrada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\entiteti\\radnovreme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\entiteti\\radnovreme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\entiteti\\proizvodjac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\entiteti\\proizvodjac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\entiteti\\prodajnajedinica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\entiteti\\prodajnajedinica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\entiteti\\primarnagrupa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\entiteti\\primarnagrupa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\entiteti\\oblikpakovanja.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\entiteti\\oblikpakovanja.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\entiteti\\menadzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\entiteti\\menadzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\entiteti\\magacioner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\entiteti\\magacioner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\entiteti\\lek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\entiteti\\lek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\entiteti\\kontrola.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\entiteti\\kontrola.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\entiteti\\farmaceut.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\entiteti\\farmaceut.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\entiteti\\apotekasalaboratorijom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\entiteti\\apotekasalaboratorijom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\entiteti\\apotekarskaustanova.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\entiteti\\apotekarskaustanova.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\dtos\\zaposlenidtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\dtos\\zaposlenidtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\dtos\\zalihadtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\dtos\\zalihadtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\dtos\\receptdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\dtos\\receptdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\dtos\\rasporedradadtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\dtos\\rasporedradadtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\dtos\\radnovremedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\dtos\\radnovremedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\dtos\\proizvodjacdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\dtos\\proizvodjacdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\dtos\\prodajnajedinicadtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\dtos\\prodajnajedinicadtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\dtos\\oblikpakovanjadtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\dtos\\oblikpakovanjadtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\dtos\\lekdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\dtos\\lekdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\dtos\\kontroladtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\dtos\\kontroladtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\dtos\\kategorijadtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\dtos\\kategorijadtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\dtos\\apotekarskaustanovadtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\dtos\\apotekarskaustanovadtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\controllers\\recepticontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\controllers\\recepticontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\controllers\\proizvodjacicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\controllers\\proizvodjacicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\controllers\\prodajnejedinicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\controllers\\prodajnejedinicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\controllers\\lekovicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\controllers\\lekovicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\controllers\\apotekarskeustanovecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\controllers\\apotekarskeustanovecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|c:\\users\\user\\desktop\\apoteka\\apoteka-iii deo\\apoteka-iii deo\\iii_deo_projekta\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0A89450C-F1FD-43FA-BB60-6B06EE9E8B7A}|III_deo_projekta\\III_deo_projekta.csproj|solutionrelative:iii_deo_projekta\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Program.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Program.cs",
+              "RelativeToolTip": "III_deo_projekta\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T14:48:03.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Startup.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Startup.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Startup.cs",
+              "RelativeToolTip": "III_deo_projekta\\Startup.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAkwGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T14:10:55.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ZaposleniController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Controllers\\ZaposleniController.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Controllers\\ZaposleniController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Controllers\\ZaposleniController.cs",
+              "RelativeToolTip": "III_deo_projekta\\Controllers\\ZaposleniController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAswCIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:03:54.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DistributeriController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Controllers\\DistributeriController.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Controllers\\DistributeriController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Controllers\\DistributeriController.cs",
+              "RelativeToolTip": "III_deo_projekta\\Controllers\\DistributeriController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T14:11:02.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Distributer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\Distributer.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Entiteti\\Distributer.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\Distributer.cs",
+              "RelativeToolTip": "III_deo_projekta\\Entiteti\\Distributer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T14:13:30.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TehnicarMapiranje.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\TehnicarMapiranje.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Mapiranja\\TehnicarMapiranje.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\TehnicarMapiranje.cs",
+              "RelativeToolTip": "III_deo_projekta\\Mapiranja\\TehnicarMapiranje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:45:30.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DistributerDtos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\DistributerDtos.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\DTOs\\DistributerDtos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\DistributerDtos.cs",
+              "RelativeToolTip": "III_deo_projekta\\DTOs\\DistributerDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T14:11:14.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DistributerMapiranje.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\DistributerMapiranje.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Mapiranja\\DistributerMapiranje.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\DistributerMapiranje.cs",
+              "RelativeToolTip": "III_deo_projekta\\Mapiranja\\DistributerMapiranje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T00:21:04.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DataProvider.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DataProvider.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\DataProvider.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DataProvider.cs",
+              "RelativeToolTip": "III_deo_projekta\\DataProvider.cs",
+              "ViewState": "AgIAAAYDAAAAAAAAAADwvwwDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T01:56:11.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DataLayer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DataLayer.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\DataLayer.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DataLayer.cs",
+              "RelativeToolTip": "III_deo_projekta\\DataLayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T01:58:03.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ZalihaMapiranje.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\ZalihaMapiranje.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Mapiranja\\ZalihaMapiranje.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\ZalihaMapiranje.cs",
+              "RelativeToolTip": "III_deo_projekta\\Mapiranja\\ZalihaMapiranje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:45:32.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StavkaReceptaMapiranje.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\StavkaReceptaMapiranje.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Mapiranja\\StavkaReceptaMapiranje.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\StavkaReceptaMapiranje.cs",
+              "RelativeToolTip": "III_deo_projekta\\Mapiranja\\StavkaReceptaMapiranje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:45:26.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\appsettings.json",
+              "RelativeDocumentMoniker": "III_deo_projekta\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\appsettings.json",
+              "RelativeToolTip": "III_deo_projekta\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-13T19:21:40.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "StandardnaApotekaMapiranje.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\StandardnaApotekaMapiranje.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Mapiranja\\StandardnaApotekaMapiranje.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\StandardnaApotekaMapiranje.cs",
+              "RelativeToolTip": "III_deo_projekta\\Mapiranja\\StandardnaApotekaMapiranje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:45:24.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SpecijalizovanaApotekaMapiranje.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\SpecijalizovanaApotekaMapiranje.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Mapiranja\\SpecijalizovanaApotekaMapiranje.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\SpecijalizovanaApotekaMapiranje.cs",
+              "RelativeToolTip": "III_deo_projekta\\Mapiranja\\SpecijalizovanaApotekaMapiranje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:45:22.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ZaposleniMapiranje.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\ZaposleniMapiranje.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Mapiranja\\ZaposleniMapiranje.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\ZaposleniMapiranje.cs",
+              "RelativeToolTip": "III_deo_projekta\\Mapiranja\\ZaposleniMapiranje.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:45:36.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SekundarnaKategorijaMapiranje.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\SekundarnaKategorijaMapiranje.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Mapiranja\\SekundarnaKategorijaMapiranje.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\SekundarnaKategorijaMapiranje.cs",
+              "RelativeToolTip": "III_deo_projekta\\Mapiranja\\SekundarnaKategorijaMapiranje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:45:18.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ReceptMapiranje.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\ReceptMapiranje.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Mapiranja\\ReceptMapiranje.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\ReceptMapiranje.cs",
+              "RelativeToolTip": "III_deo_projekta\\Mapiranja\\ReceptMapiranje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:45:16.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RasporedRadaMapiranje.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\RasporedRadaMapiranje.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Mapiranja\\RasporedRadaMapiranje.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\RasporedRadaMapiranje.cs",
+              "RelativeToolTip": "III_deo_projekta\\Mapiranja\\RasporedRadaMapiranje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:45:11.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RadnoVremeMapiranje.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\RadnoVremeMapiranje.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Mapiranja\\RadnoVremeMapiranje.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\RadnoVremeMapiranje.cs",
+              "RelativeToolTip": "III_deo_projekta\\Mapiranja\\RadnoVremeMapiranje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T17:46:41.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProizvodjacMapiranje.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\ProizvodjacMapiranje.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Mapiranja\\ProizvodjacMapiranje.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\ProizvodjacMapiranje.cs",
+              "RelativeToolTip": "III_deo_projekta\\Mapiranja\\ProizvodjacMapiranje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:45:06.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProdajnaJedinicaMapiranje.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\ProdajnaJedinicaMapiranje.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Mapiranja\\ProdajnaJedinicaMapiranje.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\ProdajnaJedinicaMapiranje.cs",
+              "RelativeToolTip": "III_deo_projekta\\Mapiranja\\ProdajnaJedinicaMapiranje.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwAsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:37:35.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PrimarnaGrupaMapiranje.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\PrimarnaGrupaMapiranje.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Mapiranja\\PrimarnaGrupaMapiranje.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\PrimarnaGrupaMapiranje.cs",
+              "RelativeToolTip": "III_deo_projekta\\Mapiranja\\PrimarnaGrupaMapiranje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:45:01.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "OblikPakovanjaMapiranje.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\OblikPakovanjaMapiranje.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Mapiranja\\OblikPakovanjaMapiranje.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\OblikPakovanjaMapiranje.cs",
+              "RelativeToolTip": "III_deo_projekta\\Mapiranja\\OblikPakovanjaMapiranje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T17:24:18.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MenadzerMapiranje.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\MenadzerMapiranje.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Mapiranja\\MenadzerMapiranje.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\MenadzerMapiranje.cs",
+              "RelativeToolTip": "III_deo_projekta\\Mapiranja\\MenadzerMapiranje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:44:55.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MagacionerMapiranje.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\MagacionerMapiranje.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Mapiranja\\MagacionerMapiranje.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\MagacionerMapiranje.cs",
+              "RelativeToolTip": "III_deo_projekta\\Mapiranja\\MagacionerMapiranje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:44:53.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LekMapiranje.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\LekMapiranje.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Mapiranja\\LekMapiranje.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\LekMapiranje.cs",
+              "RelativeToolTip": "III_deo_projekta\\Mapiranja\\LekMapiranje.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:44:49.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "KontrolaMapiranje.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\KontrolaMapiranje.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Mapiranja\\KontrolaMapiranje.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\KontrolaMapiranje.cs",
+              "RelativeToolTip": "III_deo_projekta\\Mapiranja\\KontrolaMapiranje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:44:45.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "FarmaceutMapiranje.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\FarmaceutMapiranje.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Mapiranja\\FarmaceutMapiranje.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\FarmaceutMapiranje.cs",
+              "RelativeToolTip": "III_deo_projekta\\Mapiranja\\FarmaceutMapiranje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:44:31.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ApotekaSaLaboratorijomMapiranje.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\ApotekaSaLaboratorijomMapiranje.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Mapiranja\\ApotekaSaLaboratorijomMapiranje.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\ApotekaSaLaboratorijomMapiranje.cs",
+              "RelativeToolTip": "III_deo_projekta\\Mapiranja\\ApotekaSaLaboratorijomMapiranje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:44:39.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ApotekarskaUstanovaMapiranje.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\ApotekarskaUstanovaMapiranje.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Mapiranja\\ApotekarskaUstanovaMapiranje.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Mapiranja\\ApotekarskaUstanovaMapiranje.cs",
+              "RelativeToolTip": "III_deo_projekta\\Mapiranja\\ApotekarskaUstanovaMapiranje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:37:31.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Zaposleni.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\Zaposleni.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Entiteti\\Zaposleni.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\Zaposleni.cs",
+              "RelativeToolTip": "III_deo_projekta\\Entiteti\\Zaposleni.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:21:00.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Zaliha.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\Zaliha.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Entiteti\\Zaliha.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\Zaliha.cs",
+              "RelativeToolTip": "III_deo_projekta\\Entiteti\\Zaliha.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:20:58.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Tehnicar.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\Tehnicar.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Entiteti\\Tehnicar.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\Tehnicar.cs",
+              "RelativeToolTip": "III_deo_projekta\\Entiteti\\Tehnicar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:20:55.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "StandardnaApoteka.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\StandardnaApoteka.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Entiteti\\StandardnaApoteka.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\StandardnaApoteka.cs",
+              "RelativeToolTip": "III_deo_projekta\\Entiteti\\StandardnaApoteka.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:20:53.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "StavkaRecepta.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\StavkaRecepta.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Entiteti\\StavkaRecepta.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\StavkaRecepta.cs",
+              "RelativeToolTip": "III_deo_projekta\\Entiteti\\StavkaRecepta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:20:51.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "SpecijalizovanaApoteka.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\SpecijalizovanaApoteka.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Entiteti\\SpecijalizovanaApoteka.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\SpecijalizovanaApoteka.cs",
+              "RelativeToolTip": "III_deo_projekta\\Entiteti\\SpecijalizovanaApoteka.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:20:46.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "SekundarnaKategorija.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\SekundarnaKategorija.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Entiteti\\SekundarnaKategorija.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\SekundarnaKategorija.cs",
+              "RelativeToolTip": "III_deo_projekta\\Entiteti\\SekundarnaKategorija.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:20:46.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Recept.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\Recept.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Entiteti\\Recept.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\Recept.cs",
+              "RelativeToolTip": "III_deo_projekta\\Entiteti\\Recept.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:20:44.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "RasporedRada.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\RasporedRada.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Entiteti\\RasporedRada.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\RasporedRada.cs",
+              "RelativeToolTip": "III_deo_projekta\\Entiteti\\RasporedRada.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:20:32.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Proizvodjac.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\Proizvodjac.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Entiteti\\Proizvodjac.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\Proizvodjac.cs",
+              "RelativeToolTip": "III_deo_projekta\\Entiteti\\Proizvodjac.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:20:26.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "PrimarnaGrupa.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\PrimarnaGrupa.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Entiteti\\PrimarnaGrupa.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\PrimarnaGrupa.cs",
+              "RelativeToolTip": "III_deo_projekta\\Entiteti\\PrimarnaGrupa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:20:24.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ProdajnaJedinica.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\ProdajnaJedinica.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Entiteti\\ProdajnaJedinica.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\ProdajnaJedinica.cs",
+              "RelativeToolTip": "III_deo_projekta\\Entiteti\\ProdajnaJedinica.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:20:22.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "OblikPakovanja.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\OblikPakovanja.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Entiteti\\OblikPakovanja.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\OblikPakovanja.cs",
+              "RelativeToolTip": "III_deo_projekta\\Entiteti\\OblikPakovanja.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:20:19.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Menadzer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\Menadzer.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Entiteti\\Menadzer.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\Menadzer.cs",
+              "RelativeToolTip": "III_deo_projekta\\Entiteti\\Menadzer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:20:17.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Magacioner.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\Magacioner.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Entiteti\\Magacioner.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\Magacioner.cs",
+              "RelativeToolTip": "III_deo_projekta\\Entiteti\\Magacioner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:20:14.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Lek.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\Lek.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Entiteti\\Lek.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\Lek.cs",
+              "RelativeToolTip": "III_deo_projekta\\Entiteti\\Lek.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:20:11.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Kontrola.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\Kontrola.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Entiteti\\Kontrola.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\Kontrola.cs",
+              "RelativeToolTip": "III_deo_projekta\\Entiteti\\Kontrola.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:20:10.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "RadnoVreme.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\RadnoVreme.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Entiteti\\RadnoVreme.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\RadnoVreme.cs",
+              "RelativeToolTip": "III_deo_projekta\\Entiteti\\RadnoVreme.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T17:47:57.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Farmaceut.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\Farmaceut.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Entiteti\\Farmaceut.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\Farmaceut.cs",
+              "RelativeToolTip": "III_deo_projekta\\Entiteti\\Farmaceut.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:20:08.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ApotekaSaLaboratorijom.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\ApotekaSaLaboratorijom.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Entiteti\\ApotekaSaLaboratorijom.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\ApotekaSaLaboratorijom.cs",
+              "RelativeToolTip": "III_deo_projekta\\Entiteti\\ApotekaSaLaboratorijom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:20:04.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ApotekarskaUstanova.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\ApotekarskaUstanova.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Entiteti\\ApotekarskaUstanova.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Entiteti\\ApotekarskaUstanova.cs",
+              "RelativeToolTip": "III_deo_projekta\\Entiteti\\ApotekarskaUstanova.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:20:02.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ReceptDtos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\ReceptDtos.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\DTOs\\ReceptDtos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\ReceptDtos.cs",
+              "RelativeToolTip": "III_deo_projekta\\DTOs\\ReceptDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:19:57.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "RasporedRadaDtos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\RasporedRadaDtos.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\DTOs\\RasporedRadaDtos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\RasporedRadaDtos.cs",
+              "RelativeToolTip": "III_deo_projekta\\DTOs\\RasporedRadaDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:19:55.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ProizvodjacDtos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\ProizvodjacDtos.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\DTOs\\ProizvodjacDtos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\ProizvodjacDtos.cs",
+              "RelativeToolTip": "III_deo_projekta\\DTOs\\ProizvodjacDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:19:50.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "LekDtos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\LekDtos.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\DTOs\\LekDtos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\LekDtos.cs",
+              "RelativeToolTip": "III_deo_projekta\\DTOs\\LekDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:19:42.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "KategorijaDtos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\KategorijaDtos.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\DTOs\\KategorijaDtos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\KategorijaDtos.cs",
+              "RelativeToolTip": "III_deo_projekta\\DTOs\\KategorijaDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:19:38.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "ApotekarskaUstanovaDtos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\ApotekarskaUstanovaDtos.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\DTOs\\ApotekarskaUstanovaDtos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\ApotekarskaUstanovaDtos.cs",
+              "RelativeToolTip": "III_deo_projekta\\DTOs\\ApotekarskaUstanovaDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T14:11:16.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ZalihaDtos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\ZalihaDtos.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\DTOs\\ZalihaDtos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\ZalihaDtos.cs",
+              "RelativeToolTip": "III_deo_projekta\\DTOs\\ZalihaDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:11:03.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ZaposleniDtos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\ZaposleniDtos.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\DTOs\\ZaposleniDtos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\ZaposleniDtos.cs",
+              "RelativeToolTip": "III_deo_projekta\\DTOs\\ZaposleniDtos.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAgwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:11:05.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "OblikPakovanjaDtos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\OblikPakovanjaDtos.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\DTOs\\OblikPakovanjaDtos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\OblikPakovanjaDtos.cs",
+              "RelativeToolTip": "III_deo_projekta\\DTOs\\OblikPakovanjaDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T17:35:25.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "RadnoVremeDtos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\RadnoVremeDtos.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\DTOs\\RadnoVremeDtos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\RadnoVremeDtos.cs",
+              "RelativeToolTip": "III_deo_projekta\\DTOs\\RadnoVremeDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T17:47:32.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "ReceptiController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Controllers\\ReceptiController.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Controllers\\ReceptiController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Controllers\\ReceptiController.cs",
+              "RelativeToolTip": "III_deo_projekta\\Controllers\\ReceptiController.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:19:20.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ProdajnaJedinicaDtos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\ProdajnaJedinicaDtos.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\DTOs\\ProdajnaJedinicaDtos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\ProdajnaJedinicaDtos.cs",
+              "RelativeToolTip": "III_deo_projekta\\DTOs\\ProdajnaJedinicaDtos.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T17:16:59.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "ProizvodjaciController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Controllers\\ProizvodjaciController.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Controllers\\ProizvodjaciController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Controllers\\ProizvodjaciController.cs",
+              "RelativeToolTip": "III_deo_projekta\\Controllers\\ProizvodjaciController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:19:14.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "LekoviController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Controllers\\LekoviController.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Controllers\\LekoviController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Controllers\\LekoviController.cs",
+              "RelativeToolTip": "III_deo_projekta\\Controllers\\LekoviController.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAIwGwAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T17:21:25.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "KontrolaDtos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\KontrolaDtos.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\DTOs\\KontrolaDtos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\DTOs\\KontrolaDtos.cs",
+              "RelativeToolTip": "III_deo_projekta\\DTOs\\KontrolaDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:10:57.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "ApotekarskeUstanoveController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Controllers\\ApotekarskeUstanoveController.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Controllers\\ApotekarskeUstanoveController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Controllers\\ApotekarskeUstanoveController.cs",
+              "RelativeToolTip": "III_deo_projekta\\Controllers\\ApotekarskeUstanoveController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:18:32.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Properties\\launchSettings.json",
+              "RelativeToolTip": "III_deo_projekta\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-13T19:18:34.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "ProdajneJediniceController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Controllers\\ProdajneJediniceController.cs",
+              "RelativeDocumentMoniker": "III_deo_projekta\\Controllers\\ProdajneJediniceController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\apoteka\\Apoteka-III deo\\Apoteka-III deo\\III_deo_projekta\\Controllers\\ProdajneJediniceController.cs",
+              "RelativeToolTip": "III_deo_projekta\\Controllers\\ProdajneJediniceController.cs",
+              "ViewState": "AgIAACABAAAAAAAAAAAAAKMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T17:13:03.573Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

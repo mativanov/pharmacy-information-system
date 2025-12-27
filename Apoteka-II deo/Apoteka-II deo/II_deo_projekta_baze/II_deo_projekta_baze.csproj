@@ -1,0 +1,297 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{FFFF11AA-0DF5-41D7-A995-8C03BCAF321C}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>II_deo_projekta_baze</RootNamespace>
+    <AssemblyName>II_deo_projekta_baze</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Antlr3.Runtime, Version=3.5.0.2, Culture=neutral, PublicKeyToken=eb42632606e9261f, processorArchitecture=MSIL">
+      <HintPath>..\packages\Antlr3.Runtime.3.5.1\lib\net40-client\Antlr3.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="FluentNHibernate, Version=3.4.0.0, Culture=neutral, PublicKeyToken=8aa435e3cb308880, processorArchitecture=MSIL">
+      <HintPath>..\packages\FluentNHibernate.3.4.1\lib\net461\FluentNHibernate.dll</HintPath>
+    </Reference>
+    <Reference Include="Iesi.Collections, Version=4.0.0.4000, Culture=neutral, PublicKeyToken=aa95f207798dfdb4, processorArchitecture=MSIL">
+      <HintPath>..\packages\Iesi.Collections.4.0.4\lib\net461\Iesi.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.8.0.0\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="NHibernate, Version=5.4.0.0, Culture=neutral, PublicKeyToken=aa95f207798dfdb4, processorArchitecture=MSIL">
+      <HintPath>..\packages\NHibernate.5.4.9\lib\net461\NHibernate.dll</HintPath>
+    </Reference>
+    <Reference Include="Oracle.ManagedDataAccess, Version=4.122.23.1, Culture=neutral, PublicKeyToken=89b483f429c47342, processorArchitecture=MSIL">
+      <HintPath>..\packages\Oracle.ManagedDataAccess.23.9.1\lib\net472\Oracle.ManagedDataAccess.dll</HintPath>
+    </Reference>
+    <Reference Include="Remotion.Linq, Version=2.2.0.0, Culture=neutral, PublicKeyToken=fee00910d6e5f53b, processorArchitecture=MSIL">
+      <HintPath>..\packages\Remotion.Linq.2.2.0\lib\net45\Remotion.Linq.dll</HintPath>
+    </Reference>
+    <Reference Include="Remotion.Linq.EagerFetching, Version=2.2.0.0, Culture=neutral, PublicKeyToken=fee00910d6e5f53b, processorArchitecture=MSIL">
+      <HintPath>..\packages\Remotion.Linq.EagerFetching.2.2.0\lib\net45\Remotion.Linq.EagerFetching.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.4.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.6.0\lib\net462\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.SqlClient, Version=4.6.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Data.SqlClient.4.9.0\lib\net462\System.Data.SqlClient.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Diagnostics.DiagnosticSource, Version=6.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Diagnostics.DiagnosticSource.6.0.2\lib\net461\System.Diagnostics.DiagnosticSource.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Formats.Asn1, Version=8.0.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Formats.Asn1.8.0.1\lib\net462\System.Formats.Asn1.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory, Version=4.0.2.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.6.0\lib\net462\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.5.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.6.0\lib\net462\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.1.0\lib\net462\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Text.Encodings.Web, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encodings.Web.8.0.0\lib\net462\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=8.0.0.5, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Json.8.0.5\lib\net462\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.1.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.6.0\lib\net462\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DataLayer.cs" />
+    <Compile Include="DTOManager.cs" />
+    <Compile Include="DTOs.cs" />
+    <Compile Include="Entiteti\ApotekarskaUstanova.cs" />
+    <Compile Include="Entiteti\ApotekaSaLaboratorijom.cs" />
+    <Compile Include="Entiteti\Distribucija.cs" />
+    <Compile Include="Entiteti\Distributer.cs" />
+    <Compile Include="Entiteti\Farmaceut.cs" />
+    <Compile Include="Entiteti\Kontrola.cs" />
+    <Compile Include="Entiteti\Lek.cs" />
+    <Compile Include="Entiteti\Magacioner.cs" />
+    <Compile Include="Entiteti\Menadzer.cs" />
+    <Compile Include="Entiteti\OblikPakovanja.cs" />
+    <Compile Include="Entiteti\PrimarnaGrupa.cs" />
+    <Compile Include="Entiteti\ProdajnaJedinica.cs" />
+    <Compile Include="Entiteti\Proizvodjac.cs" />
+    <Compile Include="Entiteti\RadnoVreme.cs" />
+    <Compile Include="Entiteti\RasporedRada.cs" />
+    <Compile Include="Entiteti\Recept.cs" />
+    <Compile Include="Entiteti\SekundarnaKategorija.cs" />
+    <Compile Include="Entiteti\SpecijalizovanaApoteka.cs" />
+    <Compile Include="Entiteti\StandardnaApoteka.cs" />
+    <Compile Include="Entiteti\StavkaRecepta.cs" />
+    <Compile Include="Entiteti\Tehnicar.cs" />
+    <Compile Include="Entiteti\Zaliha.cs" />
+    <Compile Include="Entiteti\Zaposleni.cs" />
+    <Compile Include="Forme\GlavnaForma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forme\GlavnaForma.Designer.cs">
+      <DependentUpon>GlavnaForma.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Mapiranja\ApotekarskaUstanovaMapiranje.cs" />
+    <Compile Include="Mapiranja\ApotekaSaLaboratorijomMapiranje.cs" />
+    <Compile Include="Mapiranja\DistribucijaMapiranje.cs" />
+    <Compile Include="Mapiranja\DistributerMapiranje.cs" />
+    <Compile Include="Mapiranja\FarmaceutMapiranje.cs" />
+    <Compile Include="Mapiranja\KontrolaMapiranje.cs" />
+    <Compile Include="Mapiranja\LekMapiranje.cs" />
+    <Compile Include="Mapiranja\MagacionerMapiranje.cs" />
+    <Compile Include="Mapiranja\MenadzerMapiranje.cs" />
+    <Compile Include="Mapiranja\OblikPakovanjaMapiranje.cs" />
+    <Compile Include="Mapiranja\PrimarnaGrupaMapiranje.cs" />
+    <Compile Include="Mapiranja\ProdajnaJedinicaMapiranje.cs" />
+    <Compile Include="Mapiranja\ProizvodjacMapiranje.cs" />
+    <Compile Include="Mapiranja\RadnoVremeMapiranje.cs" />
+    <Compile Include="Mapiranja\RasporedRadaMapiranje.cs" />
+    <Compile Include="Mapiranja\ReceptMapiranje.cs" />
+    <Compile Include="Mapiranja\SekundarnaKategorijaMapiranje.cs" />
+    <Compile Include="Mapiranja\SpecijalizovanaApotekaMapiranje.cs" />
+    <Compile Include="Mapiranja\StandardnaApotekaMapiranje.cs" />
+    <Compile Include="Mapiranja\StavkaReceptaMapiranje.cs" />
+    <Compile Include="Mapiranja\TehnicarMapiranje.cs" />
+    <Compile Include="Mapiranja\ZalihaMapiranje.cs" />
+    <Compile Include="Mapiranja\ZaposleniMapiranje.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Forme\ProdajnaJedinicaForma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forme\ProdajnaJedinicaForma.Designer.cs">
+      <DependentUpon>ProdajnaJedinicaForma.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forme\LekForma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forme\LekForma.Designer.cs">
+      <DependentUpon>LekForma.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forme\ReceptForma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forme\ReceptForma.Designer.cs">
+      <DependentUpon>ReceptForma.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forme\ZalihaForma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forme\ZalihaForma.Designer.cs">
+      <DependentUpon>ZalihaForma.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forme\ZaposleniForma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forme\ZaposleniForma.Designer.cs">
+      <DependentUpon>ZaposleniForma.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forme\ZaposleniDetaljiForma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forme\ZaposleniDetaljiForma.Designer.cs">
+      <DependentUpon>ZaposleniDetaljiForma.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forme\LekDetaljiForma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forme\LekDetaljiForma.Designer.cs">
+      <DependentUpon>LekDetaljiForma.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forme\ProdajnaJedinicaDetaljiForma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forme\ProdajnaJedinicaDetaljiForma.Designer.cs">
+      <DependentUpon>ProdajnaJedinicaDetaljiForma.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forme\ReceptDetaljiForma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forme\ReceptDetaljiForma.Designer.cs">
+      <DependentUpon>ReceptDetaljiForma.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forme\ZalihaDetaljiForma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forme\ZalihaDetaljiForma.Designer.cs">
+      <DependentUpon>ZalihaDetaljiForma.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forme\GlavnaForma.resx">
+      <DependentUpon>GlavnaForma.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forme\ProdajnaJedinicaForma.resx">
+      <DependentUpon>ProdajnaJedinicaForma.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forme\LekForma.resx">
+      <DependentUpon>LekForma.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forme\ReceptForma.resx">
+      <DependentUpon>ReceptForma.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forme\ZalihaForma.resx">
+      <DependentUpon>ZalihaForma.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forme\ZaposleniForma.resx">
+      <DependentUpon>ZaposleniForma.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forme\ZaposleniDetaljiForma.resx">
+      <DependentUpon>ZaposleniDetaljiForma.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forme\LekDetaljiForma.resx">
+      <DependentUpon>LekDetaljiForma.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forme\ProdajnaJedinicaDetaljiForma.resx">
+      <DependentUpon>ProdajnaJedinicaDetaljiForma.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forme\ReceptDetaljiForma.resx">
+      <DependentUpon>ReceptDetaljiForma.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forme\ZalihaDetaljiForma.resx">
+      <DependentUpon>ZalihaDetaljiForma.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Oracle.DataAccess.Common.Configuration.Section.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Oracle.ManagedDataAccess.Client.Configuration.Section.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\background1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\background.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
